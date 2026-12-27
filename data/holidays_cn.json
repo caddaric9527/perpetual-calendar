@@ -2,31 +2,18 @@
   "_说明": "中国法定节假日安排（含调休）。由 sync_holidays.py 从国务院公告数据源自动同步，也可手工补充。",
   "_格式": "日期(YYYY-MM-DD) => {\"type\": \"休\" 或 \"班\", \"name\": \"节日名称\"}",
   "_数据源": "https://github.com/NateScarlet/holiday-cn",
-  "_更新时间": "2026-12-20T21:15:54Z",
+  "_更新时间": "2026-12-27T21:58:21Z",
   "_覆盖年份": [
     2018,
     2019,
-    2020,
-    2021,
     2022,
-    2023,
-    2024,
-    2025,
-    2026,
     2027
   ],
   "_公告": [
     "http://www.gov.cn/zhengce/zhengceku/2017-11/30/content_5243579.htm",
     "http://www.gov.cn/zhengce/zhengceku/2018-12/06/content_5346276.htm",
     "http://www.gov.cn/zhengce/zhengceku/2019-03/22/content_5375877.htm",
-    "http://www.gov.cn/zhengce/zhengceku/2019-11/21/content_5454164.htm",
-    "http://www.gov.cn/zhengce/zhengceku/2020-01/27/content_5472352.htm",
-    "http://www.gov.cn/zhengce/zhengceku/2020-11/25/content_5564127.htm",
     "http://www.gov.cn/zhengce/zhengceku/2021-10/25/content_5644835.htm",
-    "http://www.gov.cn/zhengce/zhengceku/2022-12/08/content_5730844.htm",
-    "https://www.gov.cn/zhengce/zhengceku/202310/content_6911528.htm",
-    "https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm",
-    "https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm",
     "https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm"
   ],
   "2018-01-01": {
